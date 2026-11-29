@@ -107,7 +107,7 @@ T027 → T037 → T039 → T041 → T042 → T043 → T044 → T045 → T047.
 - **Tests:** success/failure invariants (no value on failure, no error on success); field errors only on Validation.
 - **Covers:** ADR-05, design §4.1.
 
-### [ ] T011 — Permission constants
+### [x] T011 — Permission constants
 - **Depends on:** T002
 - **Scope:** `Application/Authorization/Permissions.cs` with nested `Students`, `Courses`, `Enrollments` constants
   (exact SRS names) and `All` list.
