@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="StudentCourses.UnitTests" />
+    <!-- EF Core value converter rehydrates EmailAddress via the internal FromTrusted factory (T013). -->
+    <InternalsVisibleTo Include="StudentCourses.Infrastructure" />
+  </ItemGroup>
+
+</Project>
