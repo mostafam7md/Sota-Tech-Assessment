@@ -71,7 +71,7 @@ T027 → T037 → T039 → T041 → T042 → T043 → T044 → T045 → T047.
   Microsoft.Testing.Platform (opted in via `global.json`); VSTest packages dropped. `EnforceCodeStyleInBuild` on.
   Installed runtime is 10.0.11 while ASP.NET packages are 10.0.15 — update the runtime before T018.
 
-### [ ] T003 — Architecture dependency test
+### [x] T003 — Architecture dependency test
 - **Depends on:** T002
 - **Scope:** `tests/StudentCourses.UnitTests/Architecture/LayerDependencyTests.cs` asserting via referenced
   assemblies: Domain references no project/EF/ASP.NET; Application references only Domain (+ FluentValidation);

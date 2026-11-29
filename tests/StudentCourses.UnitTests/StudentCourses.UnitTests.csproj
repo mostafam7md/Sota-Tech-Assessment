@@ -17,6 +17,8 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\StudentCourses.Domain\StudentCourses.Domain.csproj" />
     <ProjectReference Include="..\..\src\StudentCourses.Application\StudentCourses.Application.csproj" />
+    <!-- Referenced so the architecture test can inspect its assembly (T003). -->
+    <ProjectReference Include="..\..\src\StudentCourses.Infrastructure\StudentCourses.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
