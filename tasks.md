@@ -99,7 +99,7 @@ T027 → T037 → T039 → T041 → T042 → T043 → T044 → T045 → T047.
 - **Tests:** valid/invalid table (EC-ST-02/03), `A@X.com` == `a@x.com`, whitespace trimmed, 255/256 boundary.
 - **Covers:** BR-01, MR-03, MR-04, D-03.
 
-### [ ] T009 — `Result`, `Error`, `ErrorType`
+### [x] T009 — `Result`, `Error`, `ErrorType`
 - **Depends on:** T002
 - **Scope:** `Application/Common/Result.cs`: `Result`, `Result<T>`, `Error(Type, Code, Message, FieldErrors?)`,
   `ErrorType { Validation, NotFound, Conflict }`; factory helpers `Error.NotFound(code, msg)`,
