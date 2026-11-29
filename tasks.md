@@ -134,12 +134,14 @@ T027 → T037 → T039 → T041 → T042 → T043 → T044 → T045 → T047.
 - **Tests:** as T006 plus EC-CO-03 (empty description → null), 2000/2001 boundary.
 - **Covers:** FR-CO-01/03, EC-CO-03.
 
-### [ ] T010 — Paging contracts and validation
+### [x] T010 — Paging contracts and validation
 - **Depends on:** T009
 - **Scope:** `PageRequest(Page = 1, PageSize = 20)`, `PagedResponse<T>(Items, Page, PageSize, TotalCount)` with
   computed `TotalPages`; `PageRequestValidator` (FluentValidation): page ≥ 1, 1 ≤ pageSize ≤ 100.
 - **Tests:** defaults; 0/-1/101 invalid; `TotalPages` for 0, 25 (size 10 → 3), exact multiples.
 - **Covers:** MR-01, D-01, EC-PG-01/02.
+- **Notes:** validator also rejects a page whose offset `(page-1)*pageSize` exceeds `int.MaxValue`
+  (would otherwise overflow the SQL OFFSET and surface as a 500).
 
 ### [ ] T012 — Persistence ports: unit of work and persistence exceptions
 - **Depends on:** T009
